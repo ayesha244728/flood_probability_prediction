@@ -188,8 +188,6 @@ def predict_flood_probability(features_dict):
 
 ## 📞 Contact
 
-**Adeel Iqbal Memon**
-- 📧 Email: adeelmemon096@yahoo.com
 - 💼 LinkedIn: [linkedin.com/in/Ayesha Moghal](https://www.linkedin.com/in/ayesha-moghal-877416256/)
 - 🐱 GitHub: [github.com/ayesha - moghal](https://github.com/ayesha244728/)
 
